@@ -1,0 +1,22 @@
+
+# Data processing
+pandas
+
+# Database connection
+SQLAlchemy
+PyMySQL
+
+# Environment configuration
+python-dotenv
+
+# Data analysis and statistical testing
+scipy
+statsmodels
+
+# Data visualization
+matplotlib
+seaborn
+
+# Jupyter Notebook
+jupyter
+sqlparse
