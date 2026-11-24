@@ -1,22 +1,23 @@
-
 # Data processing
-pandas
+pandas==3.0.3
 
 # Database connection
-SQLAlchemy
-PyMySQL
+SQLAlchemy==2.0.51
+PyMySQL==1.2.0
 
 # Environment configuration
-python-dotenv
+python-dotenv==1.2.4
 
 # Data analysis and statistical testing
-scipy
-statsmodels
+scipy==1.18.1
+statsmodels==0.15.0
 
 # Data visualization
-matplotlib
-seaborn
+matplotlib==3.11.0
+seaborn==0.13.2
 
 # Jupyter Notebook
-jupyter
-sqlparse
+jupyter==1.1.1
+
+# SQL script parsing
+sqlparse==0.6.0
