@@ -146,12 +146,10 @@ The report includes:
 
 Report: `reports/northwind_executive_dashboard.pbix`
 
-## Repository Structure
-
-```text
 northwind-capstone-pipeline/
 │
 ├── data/
+│   └── raw/                  # Source CSV files
 │
 ├── notebooks/
 │   ├── northwind_warehouse_etl.ipynb
@@ -161,15 +159,23 @@ northwind-capstone-pipeline/
 │   └── northwind_executive_dashboard.pbix
 │
 ├── sql/
+│   ├── 01_create_db_and_schemas.sql
+│   ├── 02_create_staging.sql
+│   ├── 03_create_warehouse.sql
+│   ├── 04_upsert_dimensions.sql
+│   └── 05_upsert_fact_sales.sql
 │
 ├── src/
+│   ├── __init__.py
+│   ├── config.py
+│   ├── db_connector.py
+│   ├── stage_raw_data.py
 │   └── transform_warehouse.py
 │
-├── .gitignore
-├── README.md
+├── run_pipeline.py
 ├── requirements.txt
-└── run_pipeline.py
-```
+├── .gitignore
+└── README.md
 
 ## Key Skills Demonstrated
 
