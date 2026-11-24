@@ -199,7 +199,38 @@ northwind-capstone-pipeline/
 
 This capstone project demonstrates the ability to build an end-to-end analytics solution, develop a repeatable ETL pipeline, design a dimensional data warehouse, perform statistical analysis, and communicate business performance through interactive dashboards.
 
+
+
 ---
+
+
+### ETL Pipeline Orchestration
+
+The ETL process is orchestrated by `run_pipeline.py`, which executes the complete workflow in a predefined sequence.
+
+**Pipeline execution steps:**
+
+1. **Database Initialization** – Creates the staging (`stg`) and data warehouse (`dw`) schemas.
+2. **Staging Preparation** – Creates staging tables using SQL scripts.
+3. **Raw Data Ingestion** – Loads 11 source CSV files from `data/raw/` into the staging database.
+4. **Data Warehouse Initialization** – Creates the warehouse schema, dimension tables, fact table, and date dimension.
+5. **Dimension Loading** – Loads and updates dimension tables using SQL upsert operations.
+6. **Fact Loading** – Populates the `fact_sales` fact table.
+
+**Additional implementation features:**
+- Sequential SQL script execution using `sqlparse`.
+- Logging of pipeline execution steps and errors.
+- Automatic skipping of date generation when the date dimension is already complete.
+- Exception handling with detailed error logging.
+- Database engine disposal to ensure proper resource cleanup.
+
+**Run the complete pipeline:**
+
+```bash
+python run_pipeline.py
+```
+
+
 
 **Author:** Maria  
 **Project:** Northwind Data Analyst Capstone
